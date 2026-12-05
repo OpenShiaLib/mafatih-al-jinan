@@ -1,0 +1,20 @@
+slug: mafatih-al-jinan
+source_id: 13721
+source_key: "13721-ar-mafatih"
+title:
+  original: "مفاتيح الجنان و تعليقات جديدة"
+  en: "Mafatih al-Jinan"
+author:
+  original: "عباس قمی"
+language: "ar"
+volume_count: 1
+license: free-publication (as declared by the collection; verify per volume before redistribution)
+status: raw-source
+outputs:
+  web: planned   # Astro static site from content/
+  pdf: planned   # context-lmtx, printable
+  translations: planned  # top-10 world languages, glossary-aligned
+provenance:
+  downloaded_via: ghbook_downloader.py (original URL not recorded)
+  archived_at: 2026-12-05
+  source_files_kept_verbatim: true
